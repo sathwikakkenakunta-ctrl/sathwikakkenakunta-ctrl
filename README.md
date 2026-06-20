@@ -1,5 +1,5 @@
-# 💫 About Me:
-# Hi, I'm Sathwik 👋<br><br>💻 Software Developer from India<br>🌐 Building modern web applications<br>📱 Flutter mobile app developer<br>🤖 Exploring AI & automation<br>⚡ Passionate about clean UI/UX<br>🚀 Learning full-stack development<br>🛠️ Turning ideas into real products<br>📚 Always learning new technologies<br>☕ Code • Build • Improve<br>
+# SATHWIK AKKENAKUNTA
+
 
 
 ## 🌐 Socials:
